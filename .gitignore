@@ -1,0 +1,11 @@
+data/
+*.edf
+*.edf.seizures
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.pyc
+.DS_Store
+
+# fleet brief stays local
+CLAUDE.md
