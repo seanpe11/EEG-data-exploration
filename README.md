@@ -14,4 +14,4 @@ Runnable copy on Colab: https://colab.research.google.com/drive/1lZJ6qtG9C2skwLv
 - `figures/` — saved plots
 - `notes/` — concept and method notes (copies of the notes I keep in my Obsidian vault, one file
   per concept) and the AI-use statement
-- `data/` — local EDF cache, gitignored
+- `dataset/` — local copy of the CHB-MIT files used, gitignored

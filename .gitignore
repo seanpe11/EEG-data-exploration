@@ -1,4 +1,5 @@
 data/
+/dataset/
 *.edf
 *.edf.seizures
 .ipynb_checkpoints/
